@@ -17,7 +17,7 @@ Design (common random numbers across hedges and frequencies):
   * Error e = C0 - (F_T-K)^+ + sum phi_k (F_{k+1}-F_k), per unit of F0, no costs.
 
 Two parameter sets:  'calibrated' = median of our daily calibrations (2019-26),
-'time-series' = the team's VIX/NIFTY estimate (kappa, theta, xi, rho) with v0 = theta.
+'time-series' = the Experiment A VIX/NIFTY estimate (kappa, theta, xi, rho) with v0 = theta.
 
 Usage:  python -m heston.simulate
 """

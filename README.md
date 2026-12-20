@@ -14,7 +14,7 @@ An earlier single-experiment version is `report/report.pdf`.
 | `results/` | calibrated parameters (`params.csv`), pricing errors (`oos.csv.gz`), hedging errors (`hedge.csv.gz`, `hedge_paired.csv`) |
 | `report/` | reports, `numbers.tex` (generated macros), `tables/`, `figures/` (PDF), `figures_png/` |
 | `demo/` | interactive demo `hedged_desk.html` (open in any browser with internet, for the chart library): run a hedged option-selling desk on the real data with your own capital, leverage, hedge and costs; built by `python -m heston.demo_data` from `template.html` |
-| `team_code/` | the team's time-series / rough Heston code (Experiment A), unmodified zip, and `verification/`: outputs of a full re-run of that code (19 Nov 2026, 69 tests pass) used to check every Experiment A number in the report |
+| `rough_heston/` | time-series / rough Heston code (Experiment A), unmodified zip, and `verification/`: outputs of a full re-run of that code (19 Nov 2026, 69 tests pass) used to check every Experiment A number in the report |
 
 ## What the code does
 | Module | Stage |
@@ -42,9 +42,9 @@ python -m heston.demo_data                  # interactive demo page (demo/hedged
 cd report && pdflatex final_report && pdflatex final_report
 ```
 All Experiment B numbers in the report come from `report/numbers.tex` (generated).
-Experiment A numbers are transcribed from the team's outputs into
-`report/teammate_numbers.tex`, `report/tables/ts_pricing.tex` and `report/tables/ts_hedging.tex`;
-to regenerate them run the team's code (see `team_code/`, its README).
+Experiment A numbers are transcribed from the Experiment A outputs into
+`report/timeseries_numbers.tex`, `report/tables/ts_pricing.tex` and `report/tables/ts_hedging.tex`;
+to regenerate them run the Experiment A code (see `rough_heston/`, its README).
 
 ## Data sources
 NSE India F&O bhavcopy archives (nsearchives.nseindia.com); NIFTY 50 history (niftyindices.com);

@@ -5,7 +5,7 @@ __pycache__/
 *.pyc
 _zip_stage/
 *.zip
-!team_code/MACF244_heston_rough_all_code.zip
+!rough_heston/MACF244_heston_rough_all_code.zip
 results/chunks/
 # raw NSE bhavcopy daily files (504 MB): MANIFEST.jsonl is committed
 data/raw/bhavcopy/nifty/
