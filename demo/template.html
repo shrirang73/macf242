@@ -600,9 +600,7 @@ function renderTrade(j) {
     <div class="line"><span class="buy">BUY fut · Black–Scholes</span><span>${(bs[0] * units).toFixed(1)} u · φ ${bs[0].toFixed(3)}</span></div>
     <hr><div class="line"><span>Heston delta ∂C/∂F</span><span>${TR.dh[j] === null ? "–" : TR.dh[j].toFixed(3)}</span></div>
     <div class="line"><span>Correction (ρξ/F)·∂C/∂v</span><span>${TR.dh[j] === null ? "–" : (mv[0] - TR.dh[j]).toFixed(3)}</span></div>
-    <div class="line"><span>ρ, ξ fitted that day</span><span>${TR.rho[j] === null ? "–" : TR.rho[j].toFixed(2)}, ${TR.xi[j] === null ? "–" : TR.xi[j].toFixed(2)}</span></div>
-    <hr><div class="line"><span>Settles at</span><span>${fmtP(F[n])}</span></div>
-    <div class="line"><span>Payoff to buyer</span><span>${fmtP(payoff)} pts</span></div>`;
+    <div class="line"><span>ρ, ξ fitted that day</span><span>${TR.rho[j] === null ? "–" : TR.rho[j].toFixed(2)}, ${TR.xi[j] === null ? "–" : TR.xi[j].toFixed(2)}</span></div>`;
   const c = chart("chart-trade"), ax = baseAxis();
   c.setOption({ animationDuration: 500, textStyle: { fontFamily: "Inter, sans-serif" },
     grid: [{ left: 70, right: 96, top: 14, height: "36%" }, { left: 70, right: 96, top: "57%", height: "33%" }],
