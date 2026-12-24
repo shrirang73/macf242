@@ -1,0 +1,7 @@
+outcome,realised,heston_expected
+called_t1,105.0,113.0548475
+called_t2,34.0,23.587525
+called_t3,7.0,10.847165
+principal_returned,40.0,31.42679000000001
+loss,6.0,13.083672500000002
+worst_loss_paid,70.56664325728006,

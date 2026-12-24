@@ -1,0 +1,9 @@
+File: fred_INDIR3TIB01STM.csv
+Series: INDIR3TIB01STM, Interest Rates: 3-Month or 90-Day Rates and Yields: Interbank Rates: Total for India
+Source: Organization for Economic Co-operation and Development (Main Economic Indicators), retrieved from FRED,
+        Federal Reserve Bank of St. Louis, https://fred.stlouisfed.org/series/INDIR3TIB01STM
+Download: https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDIR3TIB01STM
+Units: percent a year, not seasonally adjusted. Frequency: monthly. Coverage: 2011-11 to 2026-11 (181 values).
+Use: proxy discount rate for heston/run_notes.py. The value for month M is used only from the first day of
+month M+1; issue dates before the series is available use a flat 6% assumption and are flagged.
+Today's revised series is used, not the vintages published at the time.
